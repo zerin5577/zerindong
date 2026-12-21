@@ -228,7 +228,10 @@ main {
 /* Collapsible abstracts */
 details > summary {
   cursor: pointer;
-  color: #18bc9c;
+  color: var(--navy-light);
   margin-bottom: 0.5rem;
 }
-details > summary:hover { text-decoration: underline; }
+details > summary:hover {
+  color: var(--gold);
+  text-decoration: underline;
+}
